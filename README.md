@@ -66,4 +66,4 @@ A simple task management website designed to manage everyday tasks.
 
 **Technologies:** HTML  CSS  JavaScript
 
-<a href="https://tinytasks-s.vercel.app">TinyTask Demo</a>
+<a href="https://nanotasks.vercel.app">NanoTasks Demo</a>
