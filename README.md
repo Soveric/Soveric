@@ -56,7 +56,11 @@ I'm a Computer Science graduate Learning, Exploring, Building Websites and Softw
 
 # Featured Projects
 
->### TinyTasks
+>### Soveric
+A webpage Showing My Works.
+<a href="https://soveric.vercel.app">Soveric </a>
+ 
+>### NanoTasks
 A simple task management website designed to manage everyday tasks.
 
 - Add task
@@ -67,3 +71,4 @@ A simple task management website designed to manage everyday tasks.
 **Technologies:** HTML  CSS  JavaScript
 
 <a href="https://nanotasks.vercel.app">NanoTasks Demo</a>
+
